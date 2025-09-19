@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "title": "Spicy Chickpea Curry",
+    "description": "A quick spicy curry",
+    "ingredients": [
+      "chickpeas",
+      "tomato",
+      "spices"
+    ],
+    "instructions": "Cook and serve."
+  },
+  {
+    "id": 2,
+    "title": "Avocado Toast",
+    "description": "Healthy breakfast",
+    "ingredients": [
+      "bread",
+      "avocado"
+    ],
+    "instructions": "Toast bread, mash avocado."
+  },
+  {
+    "id": 3,
+    "title": "Pancakes",
+    "description": "Fluffy pancakes",
+    "ingredients": [
+      "flour",
+      "milk",
+      "egg"
+    ],
+    "instructions": "Mix and fry."
+  }
+]
